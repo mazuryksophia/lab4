@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <title>ЛР №4 — Робота з графікою</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="favicon.ico">
+</head>
+
+<body>
+
+    <h1>Лабораторна робота №4</h1>
+
+    <img src="img/svg.svg" alt="SVG image" class="img-style">
+
+    <div class="gallery">
+
+        <div class="card">
+            <p>JPG + CSS анімація</p>
+            <img src="img/photo.jpg" alt="JPG image" class="img-jpg">
+        </div>
+
+        <div class="card">
+            <p>PNG + CSS анімація</p>
+            <img src="img/sticker.png" alt="PNG image" class="img-png">
+        </div>
+
+        <div class="card">
+            <p>SVG + JavaScript анімація</p>
+            <img src="img/cat.svg?v=2" alt="SVG icon" class="img-st" id="svgCat">
+            <button class="btn" id="btnRotate">Крутити</button>
+        </div>
+
+        <div class="card">
+            <p>SVG анімація (всередині SVG)</p>
+            <svg class="svg-anim" width="140" height="140" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="50" cy="50" r="22" fill="#9F46F2">
+                    <animate attributeName="r" values="18;28;18" dur="1.4s" repeatCount="indefinite" />
+                </circle>
+            </svg>
+        </div>
+
+    </div>
+ 
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+
+
+

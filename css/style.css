@@ -1,0 +1,121 @@
+.img-style {
+    width: 350px;
+    display: block;
+    margin: 30px auto;
+    border: 4px solid #9F46F2;
+    border-radius: 12px;
+    box-shadow: 0 10px 20px rgba(159, 70, 242, 0.4);
+    background: white;
+}
+
+h1 {
+    text-align: center;
+    color: #465DF2;
+}
+
+p {
+    text-align: center;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+
+    background-image: url("../img/background.png");
+    background-repeat: repeat;
+    background-size: 200px;
+}
+
+h2 {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.gallery {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 20px;
+}
+
+.card {
+    width: 260px;
+    background: rgba(255, 255, 255, 0.8);
+    border: 3px solid #9F46F2;
+    border-radius: 16px;
+    padding: 16px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(159, 70, 242, 0.25);
+}
+
+.card p {
+    margin: 6px 0 12px;
+    font-weight: bold;
+}
+
+.img-jpg {
+    width: 220px;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    animation: float 2.8s ease-in-out infinite;
+}
+
+.img-png {
+    width: 180px;
+    animation: bounce 1.2s ease-in-out infinite;
+}
+
+.img-st {
+    width: 200px;
+    padding: 14px;
+    background: white;
+    border: 4px solid #9F46F2;
+    border-radius: 18px;
+    box-shadow: 0 10px 25px rgba(159, 70, 242, 0.35);
+    transition: transform 0.3s ease;
+}
+
+.btn {
+    margin-top: 12px;
+    padding: 8px 12px;
+    border: 2px solid #9F46F2;
+    border-radius: 12px;
+    background: white;
+    cursor: pointer;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+.svg-anim {
+    border: 3px solid #9F46F2;
+    border-radius: 16px;
+    background: white;
+    padding: 10px;
+}
+
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+@keyframes bounce {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
